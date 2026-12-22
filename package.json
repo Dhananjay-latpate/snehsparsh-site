@@ -1,0 +1,13 @@
+{
+  "name": "snehsparsh-home-massage",
+  "version": "1.0.0",
+  "description": "SnehSparsh Home Massage Service - Relax. Rejuvenate. At Your Home.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "compression": "^1.7.5",
+    "express": "^4.21.2"
+  }
+}
