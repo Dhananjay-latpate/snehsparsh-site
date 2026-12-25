@@ -174,7 +174,7 @@
       const area = document.getElementById('bookingArea')?.value.trim() || 'Pune';
       const slot = document.getElementById('bookingSlot')?.value || '';
 
-      const message = `Hello SnehSparsh! I would like to book an independent home *${service}* session.\nName: ${name}\nPhone: ${phone}\nLocality: ${area}\nPreferred Time: ${slot}`;
+      const message = `Hello SnehSparsh! I would like to reserve the *${service}* (₹9,999 All-Inclusive Private Home Ritual).\nName: ${name}\nPhone: ${phone}\nLocality: ${area}\nPreferred Time: ${slot}`;
       const waUrl = `https://wa.me/919876543210?text=${encodeURIComponent(message)}`;
 
       if (bookingFeedback) {
