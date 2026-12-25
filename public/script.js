@@ -75,7 +75,7 @@
     lightboxVideo.play().catch(() => {});
   }
 
-  // Open Video Lightbox
+  // Open Video Lightbox when tapping any clean autoplaying video card
   document.querySelectorAll('[data-open-video]').forEach((el) => {
     el.addEventListener('click', (e) => {
       e.stopPropagation();
@@ -127,17 +127,6 @@
         }
       });
     });
-
-    const galleryChip = card.querySelector('.card-gallery-chip');
-    if (galleryChip && photo && galleryList.length > 1) {
-      let currentIdx = 0;
-      galleryChip.addEventListener('click', (e) => {
-        e.stopPropagation();
-        currentIdx = (currentIdx + 1) % galleryList.length;
-        photo.src = galleryList[currentIdx];
-        dots.forEach((d, idx) => d.classList.toggle('active', idx === currentIdx));
-      });
-    }
   });
 
   // Booking modal triggers
@@ -194,5 +183,15 @@
       }
       window.open(waUrl, '_blank', 'noopener,noreferrer');
     });
+  }
+
+  // Reveal mobile sticky booking bar only after scrolling past hero CTA
+  const stickyBar = document.querySelector('.mobile-sticky-bar');
+  if (stickyBar) {
+    const toggleSticky = () => {
+      stickyBar.classList.toggle('is-visible', window.scrollY > 420);
+    };
+    window.addEventListener('scroll', toggleSticky, { passive: true });
+    toggleSticky();
   }
 })();

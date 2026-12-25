@@ -49,21 +49,15 @@
           </svg>
           <div class="brand-text">
             <span class="brand-name">SnehSparsh</span>
-            <span class="brand-tagline">Independent Home Massage</span>
+            <span class="brand-tagline">Home Massage Service</span>
           </div>
         </a>
-
-        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle navigation" aria-expanded="false">
-          <span></span>
-          <span></span>
-          <span></span>
-        </button>
 
         <ul class="nav-links" id="navLinks">
           <li><a href="#home" class="nav-link active">Home</a></li>
           <li><a href="#services" class="nav-link">Services</a></li>
-          <li><a href="#videos" class="nav-link">Videos</a></li>
-          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#videos" class="nav-link">Experience</a></li>
+          <li><a href="#about" class="nav-link">Why Us</a></li>
           <li><a href="#reviews" class="nav-link">Reviews</a></li>
           <li><a href="#faqs" class="nav-link" data-open-faq>FAQs</a></li>
           <li><a href="#contact" class="nav-link">Contact</a></li>
@@ -82,15 +76,29 @@
               <path d="M4 10h12M11 5l5 5-5 5"/>
             </svg>
           </button>
+          <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle navigation" aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
         </div>
       </nav>
 
       <!-- Hero Content -->
       <div class="hero-content container">
+        <!-- Mobile-Only Luxury Visual Showcase (Crisp, Un-Washed-Out Photo) -->
+        <div class="mobile-hero-showcase">
+          <img
+            src="/images/hero-massage.jpg"
+            alt="Luxury private home massage therapy"
+            class="mobile-hero-photo"
+          />
+        </div>
+
         <div class="hero-left">
           <div class="hero-eu-pill">
             <span class="eu-dot" aria-hidden="true"></span>
-            <span>EU-Trained Independent Male Therapist • Home Service Only for Women</span>
+            <span>EU-Trained Independent Male Therapist • Home Service Only</span>
           </div>
 
           <h1 class="hero-title">
@@ -104,7 +112,7 @@
           </h1>
 
           <p class="hero-subtitle">
-            Independent Freelance Male Massage Therapist exclusively for Women — bringing <strong>3+ years of European (EU)</strong> spa &amp; wellness experience directly to your home. No parlour, no agency — 100% private, respectful &amp; personalized care.
+            Independent freelance male massage therapist exclusively for women — bringing <strong>3+ years of European (EU)</strong> spa &amp; wellness mastery directly to your home. No parlour, no agency — 100% private, respectful &amp; personalized care.
           </p>
 
           <!-- 4 Trust Badges -->
@@ -151,26 +159,19 @@
             </div>
           </div>
 
-          <!-- Primary CTA + Watch Video Button -->
+          <!-- Primary CTA -->
           <div class="hero-cta-group">
-            <div class="hero-cta-row">
-              <button type="button" class="btn-magenta btn-hero" data-open-booking="Full Body Massage">
-                <span class="whatsapp-circle-white">
-                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                    <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0 0 12.04 2zm5.8 14.03c-.24.69-1.42 1.31-1.97 1.39-.51.08-1.16.11-1.88-.12-.44-.14-1-.33-1.72-.64-3.03-1.31-5.01-4.38-5.16-4.58-.15-.2-1.23-1.64-1.23-3.13 0-1.49.78-2.22 1.06-2.52.28-.3.61-.38.81-.38.2 0 .4 0 .58.01.19.01.44-.07.69.53.25.6.86 2.09.94 2.24.08.15.13.33.03.53-.1.2-.15.33-.3.5-.15.18-.32.4-.45.54-.15.15-.31.31-.13.62.18.3.8 1.32 1.72 2.14 1.18 1.05 2.18 1.38 2.48 1.53.3.15.48.13.66-.08.18-.2.76-.89.96-1.19.2-.3.4-.25.68-.15.28.1 1.77.83 2.07.98.3.15.5.23.58.36.08.13.08.76-.16 1.45z"/>
-                  </svg>
-                </span>
-                <span>Book Your Massage Today</span>
-                <svg class="cta-arrow" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <path d="M4 10h12M11 5l5 5-5 5"/>
+            <button type="button" class="btn-magenta btn-hero" data-open-booking="Full Body Massage">
+              <span class="whatsapp-circle-white">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0 0 12.04 2zm5.8 14.03c-.24.69-1.42 1.31-1.97 1.39-.51.08-1.16.11-1.88-.12-.44-.14-1-.33-1.72-.64-3.03-1.31-5.01-4.38-5.16-4.58-.15-.2-1.23-1.64-1.23-3.13 0-1.49.78-2.22 1.06-2.52.28-.3.61-.38.81-.38.2 0 .4 0 .58.01.19.01.44-.07.69.53.25.6.86 2.09.94 2.24.08.15.13.33.03.53-.1.2-.15.33-.3.5-.15.18-.32.4-.45.54-.15.15-.31.31-.13.62.18.3.8 1.32 1.72 2.14 1.18 1.05 2.18 1.38 2.48 1.53.3.15.48.13.66-.08.18-.2.76-.89.96-1.19.2-.3.4-.25.68-.15.28.1 1.77.83 2.07.98.3.15.5.23.58.36.08.13.08.76-.16 1.45z"/>
                 </svg>
-              </button>
-
-              <button type="button" class="btn-watch-video" data-open-video="0">
-                <span class="play-ring" aria-hidden="true">▶</span>
-                <span>Watch Videos</span>
-              </button>
-            </div>
+              </span>
+              <span>Book Your Massage Today</span>
+              <svg class="cta-arrow" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4 10h12M11 5l5 5-5 5"/>
+              </svg>
+            </button>
 
             <div class="hero-subnote">
               <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -180,45 +181,20 @@
               <span>Direct Personal Booking</span>
               <span class="dot-sep">|</span>
               <span>Flexible Home Timings</span>
-              <span class="dot-sep">|</span>
-              <span>No Middlemen</span>
             </div>
           </div>
         </div>
 
-        <!-- Right Column: Floating Handwritten Note + Interactive Live Video Card -->
-        <div class="hero-right-col">
-          <div class="hero-floating-note" aria-hidden="true">
-            <div class="floating-note-text">
-              Your Wellness...<br />
-              <span>Our Priority</span>
-            </div>
-            <svg class="floating-note-flourish" viewBox="0 0 116 28" fill="none">
-              <path d="M6 21C32 16 58 12 82 11" stroke="#A6105D" stroke-width="1.6" stroke-linecap="round"/>
-              <path d="M98 24C92 19.5 88 15.5 90 11.5C91.5 8.5 95.5 9 98 12.5C100.5 9 104.5 8.5 106 11.5C108 15.5 104 19.5 98 24Z" stroke="#C81474" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
-            </svg>
+        <!-- Desktop Top-Right Handwritten Callout -->
+        <div class="hero-floating-note" aria-hidden="true">
+          <div class="floating-note-text">
+            Your Wellness...<br />
+            <span>Our Priority</span>
           </div>
-
-          <!-- Floating Live Video Preview Card in Hero -->
-          <button type="button" class="hero-video-card" data-open-video="1" aria-label="Play European Home Spa Technique Video">
-            <div class="hero-video-thumb">
-              <video
-                src="/videos/massage-therapy.mp4"
-                poster="/images/service-back-pain.jpg"
-                autoplay
-                muted
-                loop
-                playsinline
-                preload="metadata"
-              ></video>
-              <span class="hero-video-play-btn" aria-hidden="true">▶</span>
-              <span class="hero-video-pill">LIVE PREVIEW</span>
-            </div>
-            <div class="hero-video-meta">
-              <strong>EU Spa Technique</strong>
-              <span>Tap to watch 3 therapy videos</span>
-            </div>
-          </button>
+          <svg class="floating-note-flourish" viewBox="0 0 116 28" fill="none">
+            <path d="M6 21C32 16 58 12 82 11" stroke="#A6105D" stroke-width="1.6" stroke-linecap="round"/>
+            <path d="M98 24C92 19.5 88 15.5 90 11.5C91.5 8.5 95.5 9 98 12.5C100.5 9 104.5 8.5 106 11.5C108 15.5 104 19.5 98 24Z" stroke="#C81474" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
         </div>
       </div>
 
@@ -242,18 +218,18 @@
     </header>
 
     <main class="main-surface">
-      <!-- ==================== OUR MASSAGE SERVICES (INTERACTIVE VIDEO + MULTI-IMAGE CARDS) ==================== -->
+      <!-- ==================== OUR MASSAGE SERVICES ==================== -->
       <section class="services-section container" id="services">
         <div class="section-heading-row">
           <span class="heading-line heading-line-left" aria-hidden="true"></span>
           <h2 class="section-title">Our Massage Services</h2>
           <span class="heading-line heading-line-right" aria-hidden="true"></span>
         </div>
-        <p class="section-subtitle">Hover or tap any card to preview live therapy videos &amp; switch gallery views</p>
+        <p class="section-subtitle">Choose from specialized European &amp; holistic therapies in the comfort of your home</p>
 
         <div class="services-grid">
-          <!-- Card 1: Full Body Massage (Video + Multi-Image) -->
-          <article class="service-card" data-card-video="/videos/massage-fullbody.mp4" data-video-index="0">
+          <!-- Card 1 -->
+          <article class="service-card" data-open-booking="Full Body Massage">
             <div class="service-img-wrap">
               <img
                 src="/images/service-full-body.jpg"
@@ -270,9 +246,6 @@
                 playsinline
                 preload="metadata"
               ></video>
-              <button type="button" class="card-video-chip" data-open-video="0" aria-label="Watch Full Body Massage video">
-                <span>▶</span> Video
-              </button>
               <div class="card-dots" aria-label="Switch service preview image">
                 <button type="button" class="card-dot active" data-slide="0" aria-label="View image 1"></button>
                 <button type="button" class="card-dot" data-slide="1" aria-label="View image 2"></button>
@@ -300,8 +273,8 @@
             </div>
           </article>
 
-          <!-- Card 2: Head, Face & Shoulder Massage (Video + Multi-Image) -->
-          <article class="service-card" data-card-video="/videos/massage-relaxing.mp4" data-video-index="2">
+          <!-- Card 2 -->
+          <article class="service-card" data-open-booking="Head & Shoulder Massage">
             <div class="service-img-wrap">
               <img
                 src="/images/service-head-shoulder.jpg"
@@ -318,9 +291,6 @@
                 playsinline
                 preload="metadata"
               ></video>
-              <button type="button" class="card-video-chip" data-open-video="2" aria-label="Watch Head and Face Massage video">
-                <span>▶</span> Video
-              </button>
               <div class="card-dots" aria-label="Switch service preview image">
                 <button type="button" class="card-dot active" data-slide="0" aria-label="View image 1"></button>
                 <button type="button" class="card-dot" data-slide="1" aria-label="View image 2"></button>
@@ -348,8 +318,8 @@
             </div>
           </article>
 
-          <!-- Card 3: Back Pain Relief (Video + Multi-Image) -->
-          <article class="service-card" data-card-video="/videos/massage-therapy.mp4" data-video-index="1">
+          <!-- Card 3 -->
+          <article class="service-card" data-open-booking="Back Pain Relief">
             <div class="service-img-wrap">
               <img
                 src="/images/service-back-pain.jpg"
@@ -366,9 +336,6 @@
                 playsinline
                 preload="metadata"
               ></video>
-              <button type="button" class="card-video-chip" data-open-video="1" aria-label="Watch Back Pain Relief video">
-                <span>▶</span> Video
-              </button>
               <div class="card-dots" aria-label="Switch service preview image">
                 <button type="button" class="card-dot active" data-slide="0" aria-label="View image 1"></button>
                 <button type="button" class="card-dot" data-slide="1" aria-label="View image 2"></button>
@@ -393,8 +360,8 @@
             </div>
           </article>
 
-          <!-- Card 4: Ayurvedic Massage (Interactive Multi-Image Gallery) -->
-          <article class="service-card">
+          <!-- Card 4 -->
+          <article class="service-card" data-open-booking="Ayurvedic Massage">
             <div class="service-img-wrap">
               <img
                 src="/images/service-ayurvedic.jpg"
@@ -403,9 +370,6 @@
                 data-gallery="/images/service-ayurvedic.jpg,/images/cta-spa-candles.jpg,/images/service-back-pain.jpg"
                 loading="lazy"
               />
-              <button type="button" class="card-video-chip card-gallery-chip" data-open-lightbox="/images/service-ayurvedic.jpg" aria-label="Inspect Ayurvedic Therapy Gallery">
-                <span>✦</span> 3 Views
-              </button>
               <div class="card-dots" aria-label="Switch Ayurvedic preview image">
                 <button type="button" class="card-dot active" data-slide="0" aria-label="View image 1"></button>
                 <button type="button" class="card-dot" data-slide="1" aria-label="View image 2"></button>
@@ -435,14 +399,14 @@
         </div>
       </section>
 
-      <!-- ==================== EXPERIENCE OUR THERAPY IN MOTION (3 PINTEREST VIDEOS) ==================== -->
+      <!-- ==================== EXPERIENCE OUR THERAPY IN MOTION (PURE CLEAN VIDEOS — ZERO STICKERS/TAGS) ==================== -->
       <section class="video-showcase-section container" id="videos">
         <div class="section-heading-row">
           <span class="heading-line heading-line-left" aria-hidden="true"></span>
           <h2 class="section-title">Experience Our Therapy in Motion</h2>
           <span class="heading-line heading-line-right" aria-hidden="true"></span>
         </div>
-        <p class="section-subtitle">Real European-inspired spa strokes &amp; soothing home wellness techniques</p>
+        <p class="section-subtitle">Calm, European-trained strokes &amp; soothing home wellness — tap any video to expand</p>
 
         <div class="video-reels-grid">
           <article class="reel-card" data-open-video="0">
@@ -456,10 +420,6 @@
                 playsinline
                 preload="metadata"
               ></video>
-              <div class="reel-overlay">
-                <span class="reel-tag">Full Body</span>
-                <span class="reel-play-circle" aria-hidden="true">▶</span>
-              </div>
             </div>
             <div class="reel-caption">
               <h3>Full Body Relaxation Flow</h3>
@@ -478,10 +438,6 @@
                 playsinline
                 preload="metadata"
               ></video>
-              <div class="reel-overlay">
-                <span class="reel-tag">EU Technique</span>
-                <span class="reel-play-circle" aria-hidden="true">▶</span>
-              </div>
             </div>
             <div class="reel-caption">
               <h3>European Home Spa Therapy</h3>
@@ -500,10 +456,6 @@
                 playsinline
                 preload="metadata"
               ></video>
-              <div class="reel-overlay">
-                <span class="reel-tag">Face &amp; Head</span>
-                <span class="reel-play-circle" aria-hidden="true">▶</span>
-              </div>
             </div>
             <div class="reel-caption">
               <h3>Soothing Face &amp; Head ASMR</h3>
@@ -588,7 +540,6 @@
             </div>
           </div>
 
-          <!-- Overlapping Pink Lilies in Ceramic Vase -->
           <img
             src="/images/lilies-vase.png"
             alt="Fresh pink lilies in ceramic vase"
@@ -728,9 +679,9 @@
             <span>|</span>
             <a href="#services">Services</a>
             <span>|</span>
-            <a href="#videos">Videos</a>
+            <a href="#videos">Experience</a>
             <span>|</span>
-            <a href="#about">About</a>
+            <a href="#about">Why Us</a>
             <span>|</span>
             <a href="#reviews">Reviews</a>
             <span>|</span>
@@ -774,6 +725,22 @@
         </div>
       </div>
     </footer>
+
+    <!-- ==================== MOBILE STICKY BOTTOM BOOKING BAR ==================== -->
+    <div class="mobile-sticky-bar" role="region" aria-label="Quick booking actions">
+      <a href="tel:+919876543210" class="mobile-sticky-call" aria-label="Call SnehSparsh">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+        </svg>
+        <span>Call</span>
+      </a>
+      <button type="button" class="mobile-sticky-book btn-magenta" data-open-booking="Full Body Massage">
+        <span>Book Home Visit</span>
+        <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M4 10h12M11 5l5 5-5 5"/>
+        </svg>
+      </button>
+    </div>
   </div>
 
   <!-- ==================== INTERACTIVE VIDEO LIGHTBOX MODAL ==================== -->
@@ -781,7 +748,7 @@
     <div class="modal-card modal-video-card" role="dialog" aria-modal="true" aria-labelledby="videoModalTitle">
       <button type="button" class="modal-close" data-close-modal aria-label="Close video player">×</button>
       <div class="modal-header">
-        <span class="modal-eyebrow">Therapy Video Preview</span>
+        <span class="modal-eyebrow">Therapy Video</span>
         <h3 id="videoModalTitle">Full Body Relaxation Flow</h3>
       </div>
       <div class="video-player-stage">
